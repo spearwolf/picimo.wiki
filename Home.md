@@ -12,4 +12,6 @@ loosely based on realtime 2d &and; 3d sprite rendering concepts and techniques u
 - The examples app
 - The *legendary mazes* library
 
+## [[Documentation]]
+
 ## Contribution
