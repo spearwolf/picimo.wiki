@@ -11,11 +11,6 @@ Welcome to the picimo wiki!
 ## API
 
 - Display
-- Map2D
-  - View, Layer and Renderer
-  - Import from tiled
-  - Create custom data provider
-  - Create custom renderer
 - Sprites
   - VertexObject
   - VODescriptor
@@ -24,6 +19,12 @@ Welcome to the picimo wiki!
   - Predefined Sprites:
     - SimpleSprites
     - BitmapText2D
+- Map2D
+  - View, Layer and Renderer
+  - Import from tiled
+  - Create custom data provider
+  - Create custom renderer
+
  
 
 
