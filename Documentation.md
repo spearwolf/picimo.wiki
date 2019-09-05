@@ -2,7 +2,7 @@ Welcome to the picimo wiki!
 
 ## Guides
 
-- How to import the `picimo` package in your project
+- How to import the `picimo` library in your project
 - The `Display` is your `<canvas>` context
 - About Sprites and VertexObjects
 - Create Textures: import from a TextureAtlas or as Tilesets
