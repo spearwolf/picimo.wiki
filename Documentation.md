@@ -23,6 +23,7 @@
   - Import maps from tiled
   - Create custom data provider
   - Create custom renderer
+  - Map2DPanControl
 
  
 
