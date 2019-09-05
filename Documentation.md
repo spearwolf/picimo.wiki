@@ -21,7 +21,8 @@ Welcome to the picimo wiki!
     - BitmapText2D
 - Map2D
   - View, Layer and Renderer
-  - Import from tiled
+  - Projection: Orthograhic vs. Parallax
+  - Import maps from tiled
   - Create custom data provider
   - Create custom renderer
 
