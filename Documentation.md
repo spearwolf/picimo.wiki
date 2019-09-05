@@ -5,7 +5,7 @@ Welcome to the picimo wiki!
 - How to import the `picimo` library in your project
 - The `Display` is your `<canvas>` context
 - About Sprites and VertexObjects
-- Create Textures: import from a TextureAtlas or as Tilesets
+- Create Textures: import from a TextureAtlas or Tileset
 - How to render 2d maps
 
 ## API
