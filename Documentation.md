@@ -1,5 +1,3 @@
-Welcome to the picimo wiki!
-
 ## Guides
 
 - How to import the `picimo` library in your project
