@@ -14,7 +14,7 @@
   - VertexObject
   - VODescriptor
   - SpriteGroup
-  - Use with THREE.js BufferGeometry
+  - Combine with THREE.js BufferGeometry
   - Predefined Sprites:
     - SimpleSprites
     - BitmapText2D
