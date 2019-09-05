@@ -11,6 +11,7 @@ Welcome to the picimo wiki!
 ## API
 
 - Display
+- Projection: Parallax vs. Orthograhic
 - Sprites
   - VertexObject
   - VODescriptor
@@ -21,7 +22,6 @@ Welcome to the picimo wiki!
     - BitmapText2D
 - Map2D
   - View, Layer and Renderer
-  - Projection: Orthograhic vs. Parallax
   - Import maps from tiled
   - Create custom data provider
   - Create custom renderer
