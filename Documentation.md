@@ -9,7 +9,7 @@
 ## API
 
 - Display
-- Projection: Parallax vs. Orthograhic
+- Stage2D and Projection: Parallax vs. Orthograhic
 - Sprites
   - VertexObject
   - VODescriptor
