@@ -74,6 +74,28 @@ const instanceDescriptor = new VODescriptor({
 
 ```
 
+Now that we've defined the properties of our sprites, we can create and use some of them right away ...
+
+## Create Sprites
+
+Usually you don't want to create just one sprite but several. For this reason, you can only create a *group of sprites* based on the *vertex object description*.
+
+```js
+import {SpriteGroup, VOIndices} from 'picimo';
+
+const spriteGroup = new SpriteGroup(baseDescriptor, {
+
+  capacity: 1000,  // allow a maximum of 1000 sprites in this group
+
+  indices: VOIndices.buildQuads,  // use an index based quad (2x trianlges) render call
+
+  dynamic: false,  // we don't want automatic upload of vertex data to gpu on each frame
+
+});
+
+```
+
+*TODO*
 
 
 
