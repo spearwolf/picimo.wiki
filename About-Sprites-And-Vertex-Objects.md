@@ -7,7 +7,7 @@ Most sprite libraries have predefined properties for a sprite, e.g: *texture*, *
 
 [picimo](/spearwolf/picimo/tree/master/packages/picimo) goes one step further and leaves it to the developer *which properties a sprite can have* and *how these properties influence the display*.
 
-The rendering of sprites is done in picimo in three steps:
+The rendering of sprites is done in three steps:
 1. Defining the properties of a sprite
 2. Creating sprites
 3. Display of sprites using freely defined shaders
