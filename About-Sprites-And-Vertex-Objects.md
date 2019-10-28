@@ -23,19 +23,47 @@ Let's start with a simple example:
 
 const baseDescriptor = new VODescriptor({
 
-  vertexCount: 4,  // our sprite should have 4x vertices (yeah, you're right - that's a rectangle 😉)
+  vertexCount: 4,  // our sprite should have 4x vertices
+                   // yeah, you're right - that's a rectangle 😉
 
   attributes: {
 
-    position: ['x', 'y', 'z'],  // each vertex has a position property which consists of the coordinates x, y and z
+    position: ['x', 'y', 'z'],  // each vertex has a position property
+                                // which consists of the coordinates x, y and z
 
   },
-
 });
 
 ```
 
 If you're wondering about *attributes*: *attribute* and *property* are used here as synonyms for the same thing!
+
+Picimo makes sprite *instancing* very easy: you simply define another descriptor that defines the properties of an instance.
+
+```js
+
+const instanceDescriptor = new VODescriptor({
+
+  // vertexCount: 1 is the default - in this case it means: for each instance
+
+  attributes: {
+
+    translate: ['tx', 'ty', 'tz'],
+
+    rgba: {
+      type: 'uint8',  // by default, the data type of a property is float
+                      // in this case we want something different
+
+      scalars: ['r', 'g', 'b', 'a']
+    },
+
+    opacity: {
+      size: 1  // we don't have scalars here, just a single float value
+    },
+  },
+});
+
+```
 
 
 
