@@ -2,7 +2,7 @@
 
 - How to import the `picimo` library in your project
 - The `Display` is your `<canvas>` context
-- About Sprites and VertexObjects
+- [About Sprites and Vertex Objects](https://github.com/spearwolf/picimo/wiki/About-Sprites-And-Vertex-Objects)
 - Create Textures: import from a TextureAtlas or Tileset
 - How to render 2d maps
 
