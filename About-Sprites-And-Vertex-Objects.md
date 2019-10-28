@@ -41,7 +41,7 @@ const baseDescriptor = new VODescriptor({
 
 If you're wondering about *attributes*: *attribute* and *property* are used here as synonyms for the same thing!
 
-Picimo makes sprite *instancing* very easy: you simply define another descriptor that defines the properties of an instance.
+Picimo makes *sprite instancing* very easy: you simply define another descriptor that defines the properties of an instance.
 
 ```js
 
