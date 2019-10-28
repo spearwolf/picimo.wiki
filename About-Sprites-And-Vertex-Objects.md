@@ -5,7 +5,7 @@ These can be, for example, simple images that are positioned in the scene with 2
 Most sprite libraries have predefined properties for a sprite, e.g: *texture*, *position*, *rotation*, *opacity*, *tint*
 ... and have defined a static rendering pipeline that uses these properties to represent the sprites.
 
-[picimo](https://github.com/spearwolf/picimo) goes one step further and leaves it to the developer *which properties a sprite can have* and *how these properties influence the display*.
+[picimo](/spearwolf/picimo/tree/master/packages/picimo) goes one step further and leaves it to the developer *which properties a sprite can have* and *how these properties influence the display*.
 
 The rendering of sprites is done in picimo in three steps:
 1. Defining the properties of a sprite
