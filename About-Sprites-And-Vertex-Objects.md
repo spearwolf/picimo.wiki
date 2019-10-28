@@ -54,7 +54,7 @@ const instanceDescriptor = new VODescriptor({
     translate: ['tx', 'ty', 'tz'],
 
     rgba: {
-      type: 'uint8',  // by default, the data type of a property is float
+      type: 'uint8',  // by default, the data type of a property is float32
                       // in this case we want something different
 
       scalars: ['r', 'g', 'b', 'a']
