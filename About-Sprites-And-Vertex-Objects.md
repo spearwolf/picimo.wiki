@@ -31,6 +31,9 @@ const baseDescriptor = new VODescriptor({
     position: ['x', 'y', 'z'],  // each vertex has a position property
                                 // which consists of the coordinates x, y and z
 
+    opacity: {
+      size: 1  // we don't have scalars here, just a single float value
+    },
   },
 });
 
@@ -55,10 +58,6 @@ const instanceDescriptor = new VODescriptor({
                       // in this case we want something different
 
       scalars: ['r', 'g', 'b', 'a']
-    },
-
-    opacity: {
-      size: 1  // we don't have scalars here, just a single float value
     },
   },
 });
