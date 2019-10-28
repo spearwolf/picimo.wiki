@@ -12,3 +12,32 @@ The rendering of sprites is done in picimo in three steps:
 2. Creating sprites
 3. Display of sprites using freely defined shaders
 
+## Define the properties of a sprite
+
+For picimo a sprite is an object that consists of one or more vertices.
+The *Vertex Object Descriptor* (&rarr; `VODescriptor`) structure describes how many points there are and what properties and methods they have.
+
+Let's start with a simple example:
+
+```js
+
+const baseDescriptor = new VODescriptor({
+
+  vertexCount: 4,  // our sprite should have 4x vertices (yeah, you're right - that's a rectangle 😉)
+
+  attributes: {
+
+    position: ['x', 'y', 'z'],  // each vertex has a position property which consists of the coordinates x, y and z
+
+  },
+
+});
+
+```
+
+If you're wondering about *attributes*: *attribute* and *property* are used here as synonyms for the same thing!
+
+
+
+
+
