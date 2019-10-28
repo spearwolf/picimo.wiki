@@ -15,7 +15,7 @@ The rendering of sprites is done in three steps:
 ## Define the properties of a sprite
 
 For picimo a sprite is an object that consists of one or more vertices.
-The *Vertex Object Descriptor* (&rarr; `VODescriptor`) structure describes how many points there are and what properties and methods they have.
+The *Vertex Object Descriptor* (&rarr; `VODescriptor`) structure describes how many vertices there are and what properties and methods they have.
 
 Let's start with a simple example:
 
