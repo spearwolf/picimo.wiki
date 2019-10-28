@@ -20,6 +20,7 @@ The *Vertex Object Descriptor* (&rarr; `VODescriptor`) structure describes how m
 Let's start with a simple example:
 
 ```js
+import {VODescriptor} from 'picimo';
 
 const baseDescriptor = new VODescriptor({
 
@@ -44,6 +45,7 @@ If you're wondering about *attributes*: *attribute* and *property* are used here
 Picimo makes *sprite instancing* very easy: you simply define another descriptor that defines the properties of an instance.
 
 ```js
+import {VODescriptor, hexCol2rgba} from 'picimo';
 
 const instanceDescriptor = new VODescriptor({
 
@@ -53,12 +55,20 @@ const instanceDescriptor = new VODescriptor({
 
     translate: ['tx', 'ty', 'tz'],
 
-    rgba: {
+    tint: {
       type: 'uint8',  // by default, the data type of a property is float32
                       // in this case we want something different
 
       scalars: ['r', 'g', 'b', 'a']
     },
+  },
+
+  methods: {
+
+    setColor(hexCol) {
+      this.setTint(...hexCol2rgba(hexCol));
+    },
+
   },
 });
 
