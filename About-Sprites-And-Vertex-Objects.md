@@ -2,7 +2,7 @@ One of the main features of this library is the ability to create and display [s
 
 These can be, for example, simple images that are positioned in the scene with 2d coordinates or much more complex objects with various properties that can be defined completely freely up to complete 3d models.
 
-Most sprite libraries have predefined properties for a sprite, e.g: *position*, *rotation*, *opacity*, *tint*
+Most sprite libraries have predefined properties for a sprite, e.g: *texture*, *position*, *rotation*, *opacity*, *tint*
 ... and have defined a static rendering pipeline that uses these properties to represent the sprites.
 
 [picimo](https://github.com/spearwolf/picimo) goes one step further and leaves it to the developer *which properties a sprite can have* and *how these properties influence the display*.
